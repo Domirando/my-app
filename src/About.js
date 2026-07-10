@@ -77,7 +77,7 @@ export default function About() {
             {/* Download CV */}
             <div>
               <a
-                href="/cv.pdf"
+                href="/cvs.pdf"
                 download
                 className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300"
                 style={{
