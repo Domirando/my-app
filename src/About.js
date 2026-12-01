@@ -28,7 +28,7 @@ export default function About() {
               I'm <strong className="text-white">Maftuna Vohidjonovna</strong> — a Chemical and
               Materials Engineering student with a deep passion for{' '}
               <strong className="text-amber-400">chip development engineering</strong>.
-              I believe the next great leap in technology starts at the silicon level.
+              I believe the next great leap in technology starts at the quantum level.
             </p>
             <p className="text-slate-400 text-sm leading-relaxed mb-4">
               From designing digital logic and exploring VLSI concepts to writing production React —
@@ -58,7 +58,7 @@ export default function About() {
               }}
             >
               <span style={{ fontSize: 16 }}>⬡</span>
-              Passionate about Chip Development Engineering
+              Passionate about Chip Optimization Engineering
             </div>
 
             {/* Gender equality badge */}

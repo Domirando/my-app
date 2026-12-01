@@ -3,8 +3,10 @@ import React from "react";
 const CHIP_SKILLS = [
   "Digital Logic Design",
   "Semiconductor Physics",
+  "Quantum Mechanics",
   "Circuit Analysis",
   "Materials Engineering",
+  "Quantum Computing",
 ];
 
 const OTHER = [
@@ -122,7 +124,7 @@ function IcPackage() {
             className="text-white font-black text-xl"
             style={{ letterSpacing: "-0.02em" }}
           >
-            Chip Development{" "}
+            Quantum Chip Development{" "}
             <span style={{ color: "#fbbf24" }}>Engineering</span>
           </h3>
         </div>
